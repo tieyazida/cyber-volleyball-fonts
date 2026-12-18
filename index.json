@@ -1,23 +1,138 @@
 {
-  "version": 1,
+  "version": 2,
+  "updated": "2026-12-18",
   "fonts": [
     {
-      "id": "noto-sans-sc",
-      "name": "Noto Sans SC",
-      "file": "fonts/NotoSansSC-VF.ttf",
-      "author": "Google",
+      "id": "lxgw-wenkai",
+      "name": "霞鹜文楷",
+      "name_en": "LXGW WenKai",
+      "file": "fonts/LXGWWenKai-Regular.ttf",
+      "author": "LXGW",
       "license": "OFL 1.1",
-      "desc": "无衬线黑体，默认字体。笔画均匀，界面正文最耐看。",
-      "size": 17773244
+      "category": "kai",
+      "desc": "楷体风格，笔画带手写味，长文本读起来最舒服。",
+      "size": 25928940
+    },
+    {
+      "id": "lxgw-wenkai-medium",
+      "name": "霞鹜文楷 Medium",
+      "name_en": "LXGW WenKai Medium",
+      "file": "fonts/LXGWWenKai-Medium.ttf",
+      "author": "LXGW",
+      "license": "OFL 1.1",
+      "category": "kai",
+      "desc": "同款楷体加粗一档，小字号更清楚。",
+      "size": 25800076
+    },
+    {
+      "id": "lxgw-neo-xihei",
+      "name": "霞鹜新晰黑",
+      "name_en": "LXGW Neo XiHei",
+      "file": "fonts/LXGWNeoXiHei.ttf",
+      "author": "LXGW",
+      "license": "IPA Font License 1.0",
+      "category": "hei",
+      "desc": "现代黑体，字形窄、信息密度高，适合表格和列表。",
+      "size": 7475784
+    },
+    {
+      "id": "smiley-sans",
+      "name": "得意黑",
+      "name_en": "Smiley Sans",
+      "file": "fonts/SmileySans.ttf",
+      "author": "atelier anchor",
+      "license": "OFL 1.1",
+      "category": "display",
+      "desc": "倾斜、锐利的标题体，做弹窗标题最抓眼。",
+      "size": 2629764
     },
     {
       "id": "noto-serif-sc",
-      "name": "Noto Serif SC",
-      "file": "fonts/NotoSerifSC-VF.ttf",
+      "name": "思源宋体",
+      "name_en": "Noto Serif SC",
+      "file": "fonts/NotoSerifSC.ttf",
       "author": "Google",
       "license": "OFL 1.1",
-      "desc": "宋体风格，带笔锋。标题和长文本更有味道。",
-      "size": 25129160
+      "category": "song",
+      "desc": "宋体风格，带笔锋，正式感和可读性兼顾。",
+      "size": 25125512
+    },
+    {
+      "id": "ma-shan-zheng",
+      "name": "马善政毛笔楷书",
+      "name_en": "Ma Shan Zheng",
+      "file": "fonts/MaShanZheng.ttf",
+      "author": "Google",
+      "license": "OFL 1.1",
+      "category": "hand",
+      "desc": "毛笔楷书，粗重有力，适合大标题。",
+      "size": 5857936
+    },
+    {
+      "id": "long-cang",
+      "name": "龙藏体",
+      "name_en": "Long Cang",
+      "file": "fonts/LongCang.ttf",
+      "author": "Google",
+      "license": "OFL 1.1",
+      "category": "hand",
+      "desc": "细笔手写体，飘逸，适合装饰性文字。",
+      "size": 5162508
+    },
+    {
+      "id": "zhi-mang-xing",
+      "name": "志莽行书",
+      "name_en": "Zhi Mang Xing",
+      "file": "fonts/ZhiMangXing.ttf",
+      "author": "Google",
+      "license": "OFL 1.1",
+      "category": "hand",
+      "desc": "行书风格，连笔明显，节奏感强。",
+      "size": 4063532
+    },
+    {
+      "id": "liu-jian-mao-cao",
+      "name": "刘建毛草",
+      "name_en": "Liu Jian Mao Cao",
+      "file": "fonts/LiuJianMaoCao.ttf",
+      "author": "Google",
+      "license": "OFL 1.1",
+      "category": "hand",
+      "desc": "草书，辨识度低，只适合当装饰。",
+      "size": 4951804
+    },
+    {
+      "id": "zcool-kuaile",
+      "name": "站酷快乐体",
+      "name_en": "ZCOOL KuaiLe",
+      "file": "fonts/ZCOOLKuaiLe.ttf",
+      "author": "站酷",
+      "license": "OFL 1.1",
+      "category": "display",
+      "desc": "圆润活泼，字重偏粗，适合休闲风界面。",
+      "size": 1514968
+    },
+    {
+      "id": "zcool-xiaowei",
+      "name": "站酷小薇",
+      "name_en": "ZCOOL XiaoWei",
+      "file": "fonts/ZCOOLXiaoWei.ttf",
+      "author": "站酷",
+      "license": "OFL 1.1",
+      "category": "song",
+      "desc": "细宋体，笔画纤细，适合小字号正文。",
+      "size": 6313808
+    },
+    {
+      "id": "zcool-qingke-huangyou",
+      "name": "站酷庆科黄油体",
+      "name_en": "ZCOOL QingKe HuangYou",
+      "file": "fonts/ZCOOLQingKeHuangYou.ttf",
+      "author": "站酷",
+      "license": "OFL 1.1",
+      "category": "display",
+      "desc": "粗圆黑，笔画饱满，标题冲击力强。",
+      "size": 8328684
     }
   ]
 }
