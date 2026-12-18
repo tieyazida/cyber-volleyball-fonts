@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "fonts": [
+    {
+      "id": "noto-sans-sc",
+      "name": "Noto Sans SC",
+      "file": "fonts/NotoSansSC-VF.ttf",
+      "author": "Google",
+      "license": "OFL 1.1",
+      "desc": "无衬线黑体，默认字体。笔画均匀，界面正文最耐看。",
+      "size": 17773244
+    },
+    {
+      "id": "noto-serif-sc",
+      "name": "Noto Serif SC",
+      "file": "fonts/NotoSerifSC-VF.ttf",
+      "author": "Google",
+      "license": "OFL 1.1",
+      "desc": "宋体风格，带笔锋。标题和长文本更有味道。",
+      "size": 25129160
+    }
+  ]
+}
